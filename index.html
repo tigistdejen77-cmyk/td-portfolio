@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tigist Dejen | Full-Stack Developer & Prompt Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- FIXED 3D ANIMATED BACKGROUND (Stays visible as you scroll) -->
+  <div class="global-bg-3d" aria-hidden="true">
+    <div class="bg-3d-layer" id="bg3dLayer"></div>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- Navigation (Clean: No Numbers, No Portfolio) -->
+  <header class="navbar">
+    <a href="#hero" class="logo">TD<span>.portfolio()</span></a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#about">About</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <main>
+    <!-- HERO: profile.jpg over the 3D animated background -->
+    <section id="hero" class="hero-stage">
+      <div class="hero-photo-wrapper">
+        <div class="photo-ring">
+          <img src="./assests/profile.jpg" alt="Tigist Dejen" class="profile-photo" />
+        </div>
+        <span class="status-badge">Available for Internships &amp; Projects</span>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="about-section container">
+      <div class="about-card">
+        <p class="eyebrow">&lt;Tigist Dejen /&gt;</p>
+        <h1>Tigist Dejen</h1>
+        <p class="role-title">Full-Stack Developer, Vibe Coder &amp; Prompt Engineer</p>
+        <p class="lead-text">
+          I engineer scalable full-stack web applications using the MERN stack, accelerate rapid prototyping through AI-native vibe coding, and architect precision LLM prompt workflows. Turning bold concepts into polished, production-ready digital products.
+        </p>
+
+        <div class="cta-group">
+          <a href="#portfolio" class="btn btn-primary">View Projects</a>
+          <a href="#cv" class="btn btn-secondary">View Connected CV</a>
+          <a href="https://github.com/tigistdejen77-cmyk" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2>Full-Stack, Vibe Coding &amp; AI Focus</h2>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>Bahir Dar University — 4th Year SE</h3>
+          <p>Blending classic full-stack software engineering with modern AI-assisted vibe coding and structured prompt architecture to ship clean, maintainable web apps faster.</p>
+        </article>
+        <article class="card">
+          <h3>Full-Stack Architecture</h3>
+          <p>Responsive frontends with HTML5, CSS3, JavaScript (ES6+), and React paired with Express.js &amp; MongoDB APIs deployed on Vercel, Netlify, and Render.</p>
+        </article>
+        <article class="card">
+          <h3>Vibe Coding &amp; Prompt Engineering</h3>
+          <p>Rapid AI-native iteration, Chain-of-Thought prompt design, deterministic system instructions, and LLM workflow integration for high-velocity product building.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES (Reduced by 25% each) -->
+    <section id="capabilities" class="section container">
+      <div class="section-header">
+        <span class="section-tag">Capabilities</span>
+        <h2>Technical, Vibe Coding &amp; AI Proficiency</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Full-Stack Engineering</h3>
+          <div class="skill-bar"><span>HTML5 &amp; CSS3</span><span>70%</span><div class="bar"><div style="width:70%"></div></div></div>
+          <div class="skill-bar"><span>JavaScript ES6+</span><span>65%</span><div class="bar"><div style="width:65%"></div></div></div>
+          <div class="skill-bar"><span>React.js &amp; Vite</span><span>63%</span><div class="bar"><div style="width:63%"></div></div></div>
+          <div class="skill-bar"><span>Node.js &amp; Express.js</span><span>60%</span><div class="bar"><div style="width:60%"></div></div></div>
+          <div class="skill-bar"><span>MongoDB &amp; Mongoose</span><span>57%</span><div class="bar"><div style="width:57%"></div></div></div>
+          <div class="skill-bar"><span>Git &amp; GitHub</span><span>65%</span><div class="bar"><div style="width:65%"></div></div></div>
+        </div>
+
+        <div class="card">
+          <h3>Vibe Coding, Prompting &amp; UI</h3>
+          <div class="skill-bar"><span>AI-Native Vibe Coding</span><span>71%</span><div class="bar"><div style="width:71%"></div></div></div>
+          <div class="skill-bar"><span>Structured Prompt Design &amp; CoT</span><span>70%</span><div class="bar"><div style="width:70%"></div></div></div>
+          <div class="skill-bar"><span>AI Workflow &amp; API Integration</span><span>63%</span><div class="bar"><div style="width:63%"></div></div></div>
+          <div class="skill-bar"><span>Responsive UI/UX &amp; Figma</span><span>60%</span><div class="bar"><div style="width:60%"></div></div></div>
+          <div class="skill-bar"><span>Python</span><span>53%</span><div class="bar"><div style="width:53%"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="grid-2">
+        <article class="card project-card">
+          <div class="tags">
+            <span>JavaScript ES6+</span><span>HTML5 Canvas</span><span>Game Engine</span>
+          </div>
+          <h3>100-Level Interactive Snake Game</h3>
+          <p>Browser-based progressive arcade engine built with vanilla JavaScript, collision physics, escalating difficulty, and multi-level state management.</p>
+          <div class="project-links">
+            <a href="https://preeminent-druid-77e041.netlify.app/" target="_blank" rel="noopener">Live Demo →</a>
+            <a href="https://github.com/tigistdejen77-cmyk/game" target="_blank" rel="noopener">GitHub Repo →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Vercel</span>
+          </div>
+          <h3>Lightly – Bilingual Mood &amp; Quotes App</h3>
+          <p>Full-stack bilingual (Amharic &amp; English) web application delivering daily curated inspiration and mood tracking with a responsive UI.</p>
+          <div class="project-links">
+            <a href="https://tigist-quotes-app.vercel.app/" target="_blank" rel="noopener">Live Demo →</a>
+            <a href="https://github.com/tigistdejen77-cmyk" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="tags">
+            <span>Node.js</span><span>Express</span><span>Render</span><span>Netlify</span>
+          </div>
+          <h3>Full-Stack Cloud Calculator</h3>
+          <p>Dynamic web calculator built with a decoupled frontend on Netlify and a Node.js/Express backend API hosted on Render.</p>
+          <div class="project-links">
+            <a href="https://tigistcalculator.netlify.app/" target="_blank" rel="noopener">Live Demo →</a>
+            <a href="https://github.com/tigistdejen77-cmyk" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="tags">
+            <span>Node.js</span><span>Express.js</span><span>REST API</span><span>JSON</span>
+          </div>
+          <h3>Personal Habit Tracker</h3>
+          <p>Full-stack daily habit and routine management system powered by Node.js, Express, and persistent storage with full CRUD support.</p>
+          <div class="project-links">
+            <a href="https://github.com/tigistdejen77-cmyk" target="_blank" rel="noopener">GitHub Repo →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CV: Connected to ./assests/cv.jpg -->
+    <section id="cv" class="section container">
+      <div class="section-header">
+        <span class="section-tag">Curriculum Vitae</span>
+        <h2>Resume &amp; Credentials</h2>
+      </div>
+
+      <div class="cv-wrapper">
+        <img src="./assests/cv.jpg" alt="Tigist Dejen Curriculum Vitae" class="cv-image" />
+        <div class="cta-group">
+          <a href="./assests/cv.jpg" download="Tigist-Dejen-CV.jpg" class="btn btn-primary">Download cv.jpg</a>
+          <button onclick="window.print()" class="btn btn-outline-light">Print / Save as PDF</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (with GitHub & LinkedIn buttons) -->
+    <section id="contact" class="section container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Let's Build Something Together</h2>
+        <p class="contact-meta">Email: <strong>tigistdejen77@gmail.com</strong> • Location: <strong>Bahir Dar, Ethiopia</strong></p>
+
+        <div class="social-links">
+          <a href="https://github.com/tigistdejen77-cmyk" target="_blank" rel="noopener" class="social-btn">
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener" class="social-btn social-btn-linkedin">
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form card" id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="you@example.com" required />
+        <textarea rows="5" placeholder="Tell me about your role, project, or AI workflow idea..." required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed &amp; Engineered by Tigist Dejen © 2026. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
